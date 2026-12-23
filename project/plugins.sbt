@@ -1,2 +1,2 @@
 addSbtPlugin("com.github.sbt" % "sbt-ci-release" % "1.12.1")
-addSbtPlugin("com.github.sbt" % "sbt-github-actions" % "0.32.2")
+addSbtPlugin("com.github.sbt" % "sbt-github-actions" % "0.33.0")
